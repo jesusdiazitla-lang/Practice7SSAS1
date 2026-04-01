@@ -1,0 +1,752 @@
+﻿<DataSourceView xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="116fd70e-7937-4688-af8c-95c46504530c" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>SH Database</ID>
+  <Name>SH Database</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:CurrentLayout</Name>
+      <Value>_ALL_TABLES_</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:SchemaRestriction</Name>
+      <Value></Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:RetrieveRelationships</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:Layouts</Name>
+      <Value>
+        <Layouts xmlns="">
+          <Diagram>
+            <Name>_ALL_TABLES_</Name>
+            <DiagramLayout>
+              <dds>
+                <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="12" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-11355" scrolltop="-52" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="90" x="36698" y="17912" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+                  <font>
+                    <ddsxmlobjectstreamwrapper binary="01000000900144420100065461686f6d61" />
+                  </font>
+                  <mouseicon>
+                    <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+                  </mouseicon>
+                </diagram>
+                <layoutmanager>
+                  <ddsxmlobj />
+                </layoutmanager>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="SALES" left="6521" top="7400" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="3598" height="3995" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e00000e0e00009b0f0000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dbo_SALES" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="CUSTOMERS" left="9666" top="14298" logicalid="2" controlid="2" masterid="0" hint1="0" hint2="0" width="5424" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e00003015000088130000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dbo_CUSTOMERS" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="PROMOTIONS" left="12519" top="6898" logicalid="3" controlid="3" masterid="0" hint1="0" hint2="0" width="5027" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000a313000088130000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dbo_PROMOTIONS" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="CHANNELS" left="20" top="7611" logicalid="4" controlid="4" masterid="0" hint1="0" hint2="0" width="4101" height="3572" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e000005100000f40d0000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dbo_CHANNELS" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="TIMES" left="1551" top="14298" logicalid="5" controlid="5" masterid="0" hint1="0" hint2="0" width="5715" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e00005316000088130000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dbo_TIMES" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="PRODUCTS" left="4854" top="0" logicalid="6" controlid="6" masterid="0" hint1="0" hint2="0" width="5265" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e00009114000088130000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dbo_PRODUCTS" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="9819" top="8999" logicalid="7" controlid="7" masterid="0" hint1="0" hint2="0" width="3000" height="799" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_SALES_PROMOTIONS]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="3" destid="1" sourceattachpoint="26" destattachpoint="21" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="12519" y="9398" />
+                    <point x="11319" y="9398" />
+                    <point x="11319" y="9397" />
+                    <point x="10119" y="9397" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="7087" top="4501" logicalid="8" controlid="8" masterid="0" hint1="0" hint2="0" width="1533" height="3199" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_SALES_PRODUCTS]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="6" destid="1" sourceattachpoint="9" destattachpoint="6" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="7486" y="5000" />
+                    <point x="7486" y="6200" />
+                    <point x="8320" y="6200" />
+                    <point x="8320" y="7400" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="3821" top="8998" logicalid="9" controlid="9" masterid="0" hint1="0" hint2="0" width="3000" height="799" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_SALES_CHANNELS]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="4" destid="1" sourceattachpoint="21" destattachpoint="20" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="4121" y="9397" />
+                    <point x="6521" y="9397" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="8570" top="11095" logicalid="10" controlid="10" masterid="0" hint1="0" hint2="0" width="4208" height="3703" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_SALES_CUSTOMERS]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="2" destid="1" sourceattachpoint="8" destattachpoint="9" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="12378" y="14298" />
+                    <point x="12378" y="12847" />
+                    <point x="8870" y="12847" />
+                    <point x="8870" y="11395" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="4009" top="11095" logicalid="11" controlid="11" masterid="0" hint1="0" hint2="0" width="3511" height="3703" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_SALES_TIMES]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="5" destid="1" sourceattachpoint="10" destattachpoint="3" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="4408" y="14298" />
+                    <point x="4408" y="12847" />
+                    <point x="7220" y="12847" />
+                    <point x="7220" y="11395" />
+                  </connector>
+                </ddscontrol>
+              </dds>
+</DiagramLayout>
+            <ShowRelationshipNames>False</ShowRelationshipNames>
+            <UseDiagramDefaultLayout>True</UseDiagramDefaultLayout>
+            <DiagramViewPortLeft>-11355</DiagramViewPortLeft>
+            <DiagramViewPortTop>-52</DiagramViewPortTop>
+            <DiagramBoundingLeft>0</DiagramBoundingLeft>
+            <DiagramBoundingTop>0</DiagramBoundingTop>
+            <DiagramZoom>90</DiagramZoom>
+          </Diagram>
+        </Layouts>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <DataSourceID>SH Database</DataSourceID>
+  <Schema>
+    <xs:schema id="SH_x0020_Database" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop">
+      <xs:element name="SH_x0020_Database" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:design-time-name="7965219a-1113-4a2e-9919-5eedb4c3a5e4">
+        <xs:complexType>
+          <xs:choice minOccurs="0" maxOccurs="unbounded">
+            <xs:element name="dbo_SALES" msprop:design-time-name="a293d5f8-2a0e-410c-8d45-785dfd03e1c1" msprop:FriendlyName="SALES" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="SALES">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="PROD_ID" msprop:FriendlyName="PROD_ID" msprop:DbColumnName="PROD_ID" msprop:design-time-name="70e2097f-8d01-4794-894d-7a910993d12e" type="xs:double" />
+                  <xs:element name="CUST_ID" msprop:FriendlyName="CUST_ID" msprop:DbColumnName="CUST_ID" msprop:design-time-name="138fcfc5-875b-4e7f-bf68-48492a1e471e" type="xs:double" />
+                  <xs:element name="TIME_ID" msprop:FriendlyName="TIME_ID" msprop:DbColumnName="TIME_ID" msprop:design-time-name="f9000a45-caa6-47ea-bcb3-1432f2d3a664">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="CHANNEL_ID" msprop:FriendlyName="CHANNEL_ID" msprop:DbColumnName="CHANNEL_ID" msprop:design-time-name="a83773ed-3ec5-44f1-a38d-0bb0e6ed6c3e" type="xs:double" />
+                  <xs:element name="PROMO_ID" msprop:FriendlyName="PROMO_ID" msprop:DbColumnName="PROMO_ID" msprop:design-time-name="f773f038-aa1f-45d6-8dbe-e996c829c78a" type="xs:double" />
+                  <xs:element name="QUANTITY_SOLD" msprop:FriendlyName="QUANTITY_SOLD" msprop:DbColumnName="QUANTITY_SOLD" msprop:design-time-name="5ea60d86-7649-48a2-b4c5-b69aecffb55d" type="xs:double" />
+                  <xs:element name="AMOUNT_SOLD" msprop:FriendlyName="AMOUNT_SOLD" msprop:DbColumnName="AMOUNT_SOLD" msprop:design-time-name="6cf9e39a-a3dc-4e85-96fb-a60ea6daf6c6" type="xs:double" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_CUSTOMERS" msprop:design-time-name="27eeeead-2bb6-42bb-a698-8baf29751a99" msprop:FriendlyName="CUSTOMERS" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="CUSTOMERS">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="CUST_ID" msprop:FriendlyName="CUST_ID" msprop:DbColumnName="CUST_ID" msprop:design-time-name="9a2083fc-ac6a-46d5-b56d-57fa4201848f" type="xs:double" />
+                  <xs:element name="CUST_FIRST_NAME" msprop:FriendlyName="CUST_FIRST_NAME" msprop:DbColumnName="CUST_FIRST_NAME" msprop:design-time-name="d271f36f-93bb-4a47-9973-8692176e5aa5">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="CUST_LAST_NAME" msprop:FriendlyName="CUST_LAST_NAME" msprop:DbColumnName="CUST_LAST_NAME" msprop:design-time-name="99ffca48-fbe5-42d7-a807-e370c85f5285">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="CUST_GENDER" msprop:FriendlyName="CUST_GENDER" msprop:DbColumnName="CUST_GENDER" msprop:design-time-name="47cdeaf6-8512-4686-96a9-6c10663fd4c4">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="CUST_YEAR_OF_BIRTH" msprop:FriendlyName="CUST_YEAR_OF_BIRTH" msprop:DbColumnName="CUST_YEAR_OF_BIRTH" msprop:design-time-name="5224b8f3-0eaf-4914-8afd-13ccbafe6328" type="xs:double" />
+                  <xs:element name="CUST_MARITAL_STATUS" msprop:FriendlyName="CUST_MARITAL_STATUS" msprop:DbColumnName="CUST_MARITAL_STATUS" msprop:design-time-name="3b376fc2-e882-4000-b6c6-11882c2630a3" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="CUST_STREET_ADDRESS" msprop:FriendlyName="CUST_STREET_ADDRESS" msprop:DbColumnName="CUST_STREET_ADDRESS" msprop:design-time-name="b225891c-6add-4733-984e-ec324551603c">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="CUST_POSTAL_CODE" msprop:FriendlyName="CUST_POSTAL_CODE" msprop:DbColumnName="CUST_POSTAL_CODE" msprop:design-time-name="3a2f7fff-f348-40b4-8170-7a84482a2373">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="CUST_CITY" msprop:FriendlyName="CUST_CITY" msprop:DbColumnName="CUST_CITY" msprop:design-time-name="bc1fa307-d28a-41c2-9835-ba39dded178e">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="CUST_CITY_ID" msprop:FriendlyName="CUST_CITY_ID" msprop:DbColumnName="CUST_CITY_ID" msprop:design-time-name="9c86911f-745c-4d47-9a63-698e9f84edc9" type="xs:double" />
+                  <xs:element name="CUST_STATE_PROVINCE" msprop:FriendlyName="CUST_STATE_PROVINCE" msprop:DbColumnName="CUST_STATE_PROVINCE" msprop:design-time-name="0d14b4fe-d042-441f-b4be-d915dfe907ee">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="CUST_STATE_PROVINCE_ID" msprop:FriendlyName="CUST_STATE_PROVINCE_ID" msprop:DbColumnName="CUST_STATE_PROVINCE_ID" msprop:design-time-name="0a9b0548-d98b-49a1-840b-370b1fb86796" type="xs:double" />
+                  <xs:element name="COUNTRY_ID" msprop:FriendlyName="COUNTRY_ID" msprop:DbColumnName="COUNTRY_ID" msprop:design-time-name="5401050e-24b5-47b8-b026-f5cc976fb206" type="xs:double" />
+                  <xs:element name="CUST_MAIN_PHONE_NUMBER" msprop:FriendlyName="CUST_MAIN_PHONE_NUMBER" msprop:DbColumnName="CUST_MAIN_PHONE_NUMBER" msprop:design-time-name="670a8199-7d17-478a-918d-1a57bdfda35e">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="CUST_INCOME_LEVEL" msprop:FriendlyName="CUST_INCOME_LEVEL" msprop:DbColumnName="CUST_INCOME_LEVEL" msprop:design-time-name="9606369b-0260-4005-9879-40ada5433900" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="CUST_CREDIT_LIMIT" msprop:FriendlyName="CUST_CREDIT_LIMIT" msprop:DbColumnName="CUST_CREDIT_LIMIT" msprop:design-time-name="5194a69c-c476-4f40-bca9-bb1174fc2801" type="xs:double" minOccurs="0" />
+                  <xs:element name="CUST_EMAIL" msprop:FriendlyName="CUST_EMAIL" msprop:DbColumnName="CUST_EMAIL" msprop:design-time-name="6233eb4a-ac0a-4be6-8aa8-7ae62aeb88d4" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="CUST_TOTAL" msprop:FriendlyName="CUST_TOTAL" msprop:DbColumnName="CUST_TOTAL" msprop:design-time-name="9b083af6-2fc8-4113-bc81-2adfa088a872">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="CUST_TOTAL_ID" msprop:FriendlyName="CUST_TOTAL_ID" msprop:DbColumnName="CUST_TOTAL_ID" msprop:design-time-name="3a897758-b4b3-486f-b898-bcef480e7f27" type="xs:double" />
+                  <xs:element name="CUST_SRC_ID" msprop:FriendlyName="CUST_SRC_ID" msprop:DbColumnName="CUST_SRC_ID" msprop:design-time-name="dc1a75a4-e7c6-4622-bfe8-1e5ca567c154" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="CUST_EFF_FROM" msprop:FriendlyName="CUST_EFF_FROM" msprop:DbColumnName="CUST_EFF_FROM" msprop:design-time-name="751fae97-ccc0-43b9-882a-d8628a691308" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="CUST_EFF_TO" msprop:FriendlyName="CUST_EFF_TO" msprop:DbColumnName="CUST_EFF_TO" msprop:design-time-name="1cd45958-bdd3-4a37-b1e0-4df39fb0679b" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="CUST_VALID" msprop:FriendlyName="CUST_VALID" msprop:DbColumnName="CUST_VALID" msprop:design-time-name="ecdd4a0a-12dc-4382-8d39-83b4951e78f1" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="CUST_FULLNAME" msdata:ReadOnly="true" msprop:Description="" msprop:design-time-name="d00b31d8-3daa-4a4c-be0e-7c3ae4ea4a26" msprop:IsLogical="True" msprop:DbColumnName="CUST_FULLNAME" msprop:ComputedColumnExpression="CUST_FIRST_NAME +' '+ CUST_LAST_NAME">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="511" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_PROMOTIONS" msprop:design-time-name="ac056ce9-f45b-4b0a-9e21-820d2ffa556f" msprop:FriendlyName="PROMOTIONS" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="PROMOTIONS">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="PROMO_ID" msprop:FriendlyName="PROMO_ID" msprop:DbColumnName="PROMO_ID" msprop:design-time-name="100dda34-aa91-4cf1-abb9-227278142afc" type="xs:double" />
+                  <xs:element name="PROMO_NAME" msprop:FriendlyName="PROMO_NAME" msprop:DbColumnName="PROMO_NAME" msprop:design-time-name="9ac91322-4255-4704-abc8-507ab73e1f75">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="PROMO_SUBCATEGORY" msprop:FriendlyName="PROMO_SUBCATEGORY" msprop:DbColumnName="PROMO_SUBCATEGORY" msprop:design-time-name="e7d5146f-7882-4aaf-a966-ee76c2c7efcb">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="PROMO_SUBCATEGORY_ID" msprop:FriendlyName="PROMO_SUBCATEGORY_ID" msprop:DbColumnName="PROMO_SUBCATEGORY_ID" msprop:design-time-name="aaeb5d11-2a3d-43b8-b126-eff3313973d1" type="xs:double" />
+                  <xs:element name="PROMO_CATEGORY" msprop:FriendlyName="PROMO_CATEGORY" msprop:DbColumnName="PROMO_CATEGORY" msprop:design-time-name="2164ae03-7598-4fd9-88cc-11040e9e6182">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="PROMO_CATEGORY_ID" msprop:FriendlyName="PROMO_CATEGORY_ID" msprop:DbColumnName="PROMO_CATEGORY_ID" msprop:design-time-name="c8bccb8b-fbaa-4a54-aa2b-ba232ec5378d" type="xs:double" />
+                  <xs:element name="PROMO_COST" msprop:FriendlyName="PROMO_COST" msprop:DbColumnName="PROMO_COST" msprop:design-time-name="28b8e9df-41c2-498a-9686-e28cf6a495f3" type="xs:double" />
+                  <xs:element name="PROMO_BEGIN_DATE" msprop:FriendlyName="PROMO_BEGIN_DATE" msprop:DbColumnName="PROMO_BEGIN_DATE" msprop:design-time-name="f985e68c-e5ce-43d4-bbd8-00afb0d962ed">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="PROMO_END_DATE" msprop:FriendlyName="PROMO_END_DATE" msprop:DbColumnName="PROMO_END_DATE" msprop:design-time-name="40d7e588-f380-4dcc-84ba-26c9a502797c">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="PROMO_TOTAL" msprop:FriendlyName="PROMO_TOTAL" msprop:DbColumnName="PROMO_TOTAL" msprop:design-time-name="8ea31a7f-b2cd-4a2d-9d81-5855b9fdb936">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="PROMO_TOTAL_ID" msprop:FriendlyName="PROMO_TOTAL_ID" msprop:DbColumnName="PROMO_TOTAL_ID" msprop:design-time-name="8cf17e6c-7ce4-4ff6-856e-87f653c7abe3" type="xs:double" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_CHANNELS" msprop:design-time-name="ea6b8ef6-9db9-4569-a6d5-397ddbe14dfd" msprop:FriendlyName="CHANNELS" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="CHANNELS">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="CHANNEL_ID" msprop:FriendlyName="CHANNEL_ID" msprop:DbColumnName="CHANNEL_ID" msprop:design-time-name="6a3e95ee-0c0d-46f5-a803-b3d28f6e03fe" type="xs:double" />
+                  <xs:element name="CHANNEL_DESC" msprop:FriendlyName="CHANNEL_DESC" msprop:DbColumnName="CHANNEL_DESC" msprop:design-time-name="446a92d2-62a6-4266-8e85-ed22f7c639df">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="CHANNEL_CLASS" msprop:FriendlyName="CHANNEL_CLASS" msprop:DbColumnName="CHANNEL_CLASS" msprop:design-time-name="ff3aa31a-3172-4acd-930d-3f43a54ec2ec">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="CHANNEL_CLASS_ID" msprop:FriendlyName="CHANNEL_CLASS_ID" msprop:DbColumnName="CHANNEL_CLASS_ID" msprop:design-time-name="aa00571d-c212-42f5-9c4b-9635073d91f1" type="xs:double" />
+                  <xs:element name="CHANNEL_TOTAL" msprop:FriendlyName="CHANNEL_TOTAL" msprop:DbColumnName="CHANNEL_TOTAL" msprop:design-time-name="722fbe03-7f82-487d-ab7c-368428482a33">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="CHANNEL_TOTAL_ID" msprop:FriendlyName="CHANNEL_TOTAL_ID" msprop:DbColumnName="CHANNEL_TOTAL_ID" msprop:design-time-name="260a07ca-02b4-470f-8f6a-cea75fd93ede" type="xs:double" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_TIMES" msprop:design-time-name="2cce448b-429b-462b-884b-e2f1cd1c687c" msprop:FriendlyName="TIMES" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="TIMES">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="TIME_ID" msprop:FriendlyName="TIME_ID" msprop:DbColumnName="TIME_ID" msprop:design-time-name="5bb1ac47-69d3-4a15-875f-58432befd05e">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="DAY_NAME" msprop:FriendlyName="DAY_NAME" msprop:DbColumnName="DAY_NAME" msprop:design-time-name="d916fdc0-6ba3-4bef-a29c-faca6e76ad47">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="DAY_NUMBER_IN_WEEK" msprop:FriendlyName="DAY_NUMBER_IN_WEEK" msprop:DbColumnName="DAY_NUMBER_IN_WEEK" msprop:design-time-name="4fab1b54-facf-4492-9b42-957438d9fb1e" type="xs:double" />
+                  <xs:element name="DAY_NUMBER_IN_MONTH" msprop:FriendlyName="DAY_NUMBER_IN_MONTH" msprop:DbColumnName="DAY_NUMBER_IN_MONTH" msprop:design-time-name="d764aaf8-f251-4175-b6fa-b6da52621da5" type="xs:double" />
+                  <xs:element name="CALENDAR_WEEK_NUMBER" msprop:FriendlyName="CALENDAR_WEEK_NUMBER" msprop:DbColumnName="CALENDAR_WEEK_NUMBER" msprop:design-time-name="4aefc804-56fb-4ba4-b764-f9b2b1fd8930" type="xs:double" />
+                  <xs:element name="FISCAL_WEEK_NUMBER" msprop:FriendlyName="FISCAL_WEEK_NUMBER" msprop:DbColumnName="FISCAL_WEEK_NUMBER" msprop:design-time-name="9e2d73b4-498d-43da-9265-3bedfbc37b2c" type="xs:double" />
+                  <xs:element name="WEEK_ENDING_DAY" msprop:FriendlyName="WEEK_ENDING_DAY" msprop:DbColumnName="WEEK_ENDING_DAY" msprop:design-time-name="2075c8c9-25e0-494f-a496-3ed37bd470ef">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="WEEK_ENDING_DAY_ID" msprop:FriendlyName="WEEK_ENDING_DAY_ID" msprop:DbColumnName="WEEK_ENDING_DAY_ID" msprop:design-time-name="3c1d90b3-1bd0-4fb4-bc7b-ce77235060e8" type="xs:double" />
+                  <xs:element name="CALENDAR_MONTH_NUMBER" msprop:FriendlyName="CALENDAR_MONTH_NUMBER" msprop:DbColumnName="CALENDAR_MONTH_NUMBER" msprop:design-time-name="d0dd6406-6a6d-4954-a69c-2eac8edce3ff" type="xs:double" />
+                  <xs:element name="FISCAL_MONTH_NUMBER" msprop:FriendlyName="FISCAL_MONTH_NUMBER" msprop:DbColumnName="FISCAL_MONTH_NUMBER" msprop:design-time-name="212c5e88-07c6-472a-866e-2aeed9fcb8df" type="xs:double" />
+                  <xs:element name="CALENDAR_MONTH_DESC" msprop:FriendlyName="CALENDAR_MONTH_DESC" msprop:DbColumnName="CALENDAR_MONTH_DESC" msprop:design-time-name="dfec2c6a-0e6e-4609-bc29-a79624aedf77">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="CALENDAR_MONTH_ID" msprop:FriendlyName="CALENDAR_MONTH_ID" msprop:DbColumnName="CALENDAR_MONTH_ID" msprop:design-time-name="583e6679-7445-44e8-837e-b9834bfc528b" type="xs:double" />
+                  <xs:element name="FISCAL_MONTH_DESC" msprop:FriendlyName="FISCAL_MONTH_DESC" msprop:DbColumnName="FISCAL_MONTH_DESC" msprop:design-time-name="41054a7e-fcf8-405c-a476-9f9f1463ba14">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="FISCAL_MONTH_ID" msprop:FriendlyName="FISCAL_MONTH_ID" msprop:DbColumnName="FISCAL_MONTH_ID" msprop:design-time-name="e06f5098-3663-4070-a8a7-775c8fb55a05" type="xs:double" />
+                  <xs:element name="DAYS_IN_CAL_MONTH" msprop:FriendlyName="DAYS_IN_CAL_MONTH" msprop:DbColumnName="DAYS_IN_CAL_MONTH" msprop:design-time-name="562c0839-ffe9-4820-8160-e57b56fb7523" type="xs:double" />
+                  <xs:element name="DAYS_IN_FIS_MONTH" msprop:FriendlyName="DAYS_IN_FIS_MONTH" msprop:DbColumnName="DAYS_IN_FIS_MONTH" msprop:design-time-name="46dab1b7-ef1f-4cc0-9970-265ee2d0facd" type="xs:double" />
+                  <xs:element name="END_OF_CAL_MONTH" msprop:FriendlyName="END_OF_CAL_MONTH" msprop:DbColumnName="END_OF_CAL_MONTH" msprop:design-time-name="c57d20a1-7964-4af9-94f4-bf420e0ce504">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="END_OF_FIS_MONTH" msprop:FriendlyName="END_OF_FIS_MONTH" msprop:DbColumnName="END_OF_FIS_MONTH" msprop:design-time-name="dd5ef0eb-05f0-48c0-a30a-8570789827fc">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="CALENDAR_MONTH_NAME" msprop:FriendlyName="CALENDAR_MONTH_NAME" msprop:DbColumnName="CALENDAR_MONTH_NAME" msprop:design-time-name="f78ce7ff-9c80-46eb-8029-65f41b704bc9">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="FISCAL_MONTH_NAME" msprop:FriendlyName="FISCAL_MONTH_NAME" msprop:DbColumnName="FISCAL_MONTH_NAME" msprop:design-time-name="0e39a52e-c688-4518-a788-fe147e0f35ac">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="CALENDAR_QUARTER_DESC" msprop:FriendlyName="CALENDAR_QUARTER_DESC" msprop:DbColumnName="CALENDAR_QUARTER_DESC" msprop:design-time-name="ca6d675c-65b6-48ea-85b0-6c1da619e1a7">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="CALENDAR_QUARTER_ID" msprop:FriendlyName="CALENDAR_QUARTER_ID" msprop:DbColumnName="CALENDAR_QUARTER_ID" msprop:design-time-name="a6c5446a-aa7f-4b76-a31c-bc1510f9c1f1" type="xs:double" />
+                  <xs:element name="FISCAL_QUARTER_DESC" msprop:FriendlyName="FISCAL_QUARTER_DESC" msprop:DbColumnName="FISCAL_QUARTER_DESC" msprop:design-time-name="33b32def-0221-4caf-ae03-234d731f9261">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="FISCAL_QUARTER_ID" msprop:FriendlyName="FISCAL_QUARTER_ID" msprop:DbColumnName="FISCAL_QUARTER_ID" msprop:design-time-name="3316a5ed-3ef6-4ab8-9146-9339e8d35cbd" type="xs:double" />
+                  <xs:element name="DAYS_IN_CAL_QUARTER" msprop:FriendlyName="DAYS_IN_CAL_QUARTER" msprop:DbColumnName="DAYS_IN_CAL_QUARTER" msprop:design-time-name="f4397334-b833-417b-9d1b-bf5682f4db7e" type="xs:double" />
+                  <xs:element name="DAYS_IN_FIS_QUARTER" msprop:FriendlyName="DAYS_IN_FIS_QUARTER" msprop:DbColumnName="DAYS_IN_FIS_QUARTER" msprop:design-time-name="edb025b8-a3bf-4473-81aa-778c60a62631" type="xs:double" />
+                  <xs:element name="END_OF_CAL_QUARTER" msprop:FriendlyName="END_OF_CAL_QUARTER" msprop:DbColumnName="END_OF_CAL_QUARTER" msprop:design-time-name="d634bcb1-31f8-4677-816d-8a7fbcc4d39f">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="END_OF_FIS_QUARTER" msprop:FriendlyName="END_OF_FIS_QUARTER" msprop:DbColumnName="END_OF_FIS_QUARTER" msprop:design-time-name="7400c6ff-b676-4cb1-9407-8e17798900c7">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="CALENDAR_QUARTER_NUMBER" msprop:FriendlyName="CALENDAR_QUARTER_NUMBER" msprop:DbColumnName="CALENDAR_QUARTER_NUMBER" msprop:design-time-name="7f77b42a-dbf9-46d4-bc41-4f2ee4ea5f35" type="xs:double" />
+                  <xs:element name="FISCAL_QUARTER_NUMBER" msprop:FriendlyName="FISCAL_QUARTER_NUMBER" msprop:DbColumnName="FISCAL_QUARTER_NUMBER" msprop:design-time-name="a0f0e640-8b1f-4d81-be07-1b06d97472ba" type="xs:double" />
+                  <xs:element name="CALENDAR_YEAR" msprop:FriendlyName="CALENDAR_YEAR" msprop:DbColumnName="CALENDAR_YEAR" msprop:design-time-name="3644c7b6-2bfe-4195-b015-2e07e6f6f145" type="xs:double" />
+                  <xs:element name="CALENDAR_YEAR_ID" msprop:FriendlyName="CALENDAR_YEAR_ID" msprop:DbColumnName="CALENDAR_YEAR_ID" msprop:design-time-name="dc43b719-ef84-497e-9a04-03ce59d461ed" type="xs:double" />
+                  <xs:element name="FISCAL_YEAR" msprop:FriendlyName="FISCAL_YEAR" msprop:DbColumnName="FISCAL_YEAR" msprop:design-time-name="d3e48c6c-bb11-4ff5-a9cb-5d1922114454" type="xs:double" />
+                  <xs:element name="FISCAL_YEAR_ID" msprop:FriendlyName="FISCAL_YEAR_ID" msprop:DbColumnName="FISCAL_YEAR_ID" msprop:design-time-name="258f0090-26d5-438e-8946-edb9386ee87e" type="xs:double" />
+                  <xs:element name="DAYS_IN_CAL_YEAR" msprop:FriendlyName="DAYS_IN_CAL_YEAR" msprop:DbColumnName="DAYS_IN_CAL_YEAR" msprop:design-time-name="200bd45e-8ab4-4058-81ca-8dbcd08dd4bd" type="xs:double" />
+                  <xs:element name="DAYS_IN_FIS_YEAR" msprop:FriendlyName="DAYS_IN_FIS_YEAR" msprop:DbColumnName="DAYS_IN_FIS_YEAR" msprop:design-time-name="bafe265f-95e7-473e-a253-33c01cbd13b2" type="xs:double" />
+                  <xs:element name="END_OF_CAL_YEAR" msprop:FriendlyName="END_OF_CAL_YEAR" msprop:DbColumnName="END_OF_CAL_YEAR" msprop:design-time-name="0fc99693-625b-4b84-9ce8-5d55249e8859">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="END_OF_FIS_YEAR" msprop:FriendlyName="END_OF_FIS_YEAR" msprop:DbColumnName="END_OF_FIS_YEAR" msprop:design-time-name="83d0c569-8204-4360-90c7-1a402363d172">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_PRODUCTS" msprop:design-time-name="a436e3ae-3adf-4607-80c7-36224212a458" msprop:FriendlyName="PRODUCTS" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="PRODUCTS">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="PROD_ID" msprop:FriendlyName="PROD_ID" msprop:DbColumnName="PROD_ID" msprop:design-time-name="145f59fb-c883-4b37-89be-f8188afca80d" type="xs:double" />
+                  <xs:element name="PROD_NAME" msprop:FriendlyName="PROD_NAME" msprop:DbColumnName="PROD_NAME" msprop:design-time-name="ff366ab1-6fe0-40b8-bc31-a8cc7010da52">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="PROD_DESC" msprop:FriendlyName="PROD_DESC" msprop:DbColumnName="PROD_DESC" msprop:design-time-name="d3cfe19d-9627-4a6b-a515-ff0acee1b2cd">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="PROD_SUBCATEGORY" msprop:FriendlyName="PROD_SUBCATEGORY" msprop:DbColumnName="PROD_SUBCATEGORY" msprop:design-time-name="4ed38f03-affc-4959-b537-77c4f2214d2b">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="PROD_SUBCATEGORY_ID" msprop:FriendlyName="PROD_SUBCATEGORY_ID" msprop:DbColumnName="PROD_SUBCATEGORY_ID" msprop:design-time-name="ae80f10d-98d2-44b9-bad0-357bc322dea9" type="xs:double" />
+                  <xs:element name="PROD_SUBCATEGORY_DESC" msprop:FriendlyName="PROD_SUBCATEGORY_DESC" msprop:DbColumnName="PROD_SUBCATEGORY_DESC" msprop:design-time-name="a2061c39-cd84-4e30-b73e-04aeab176125">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="PROD_CATEGORY" msprop:FriendlyName="PROD_CATEGORY" msprop:DbColumnName="PROD_CATEGORY" msprop:design-time-name="d3ac764b-856c-4524-91b0-a7519d079930">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="PROD_CATEGORY_ID" msprop:FriendlyName="PROD_CATEGORY_ID" msprop:DbColumnName="PROD_CATEGORY_ID" msprop:design-time-name="92b92cd1-0589-4c45-8b8a-c48df345a9fd" type="xs:double" />
+                  <xs:element name="PROD_CATEGORY_DESC" msprop:FriendlyName="PROD_CATEGORY_DESC" msprop:DbColumnName="PROD_CATEGORY_DESC" msprop:design-time-name="84ece73d-a7f4-428f-88d6-1206fcfcb362">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="PROD_WEIGHT_CLASS" msprop:FriendlyName="PROD_WEIGHT_CLASS" msprop:DbColumnName="PROD_WEIGHT_CLASS" msprop:design-time-name="8dd86099-b02a-4513-a74f-11f4de4ebd75" type="xs:double" />
+                  <xs:element name="PROD_UNIT_OF_MEASURE" msprop:FriendlyName="PROD_UNIT_OF_MEASURE" msprop:DbColumnName="PROD_UNIT_OF_MEASURE" msprop:design-time-name="56e64e28-0f24-4a3c-8fea-cf8d97140829" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="PROD_PACK_SIZE" msprop:FriendlyName="PROD_PACK_SIZE" msprop:DbColumnName="PROD_PACK_SIZE" msprop:design-time-name="c3bbd477-9398-475d-9ae2-5f1e326a9dd9">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="SUPPLIER_ID" msprop:FriendlyName="SUPPLIER_ID" msprop:DbColumnName="SUPPLIER_ID" msprop:design-time-name="e1d360d5-fb66-4970-a1d9-f916b9572126" type="xs:double" />
+                  <xs:element name="PROD_STATUS" msprop:FriendlyName="PROD_STATUS" msprop:DbColumnName="PROD_STATUS" msprop:design-time-name="146a0869-2f65-42b4-8df5-93d09e2fe301">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="PROD_LIST_PRICE" msprop:FriendlyName="PROD_LIST_PRICE" msprop:DbColumnName="PROD_LIST_PRICE" msprop:design-time-name="ac33437b-9ab0-428e-9b48-ac1865ac9f7c" type="xs:double" />
+                  <xs:element name="PROD_MIN_PRICE" msprop:FriendlyName="PROD_MIN_PRICE" msprop:DbColumnName="PROD_MIN_PRICE" msprop:design-time-name="af343df3-63dc-4d8d-a880-b2cf4566fbb7" type="xs:double" />
+                  <xs:element name="PROD_TOTAL" msprop:FriendlyName="PROD_TOTAL" msprop:DbColumnName="PROD_TOTAL" msprop:design-time-name="dc4ee64f-18ce-4b9d-ac1f-07777e12c425">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="PROD_TOTAL_ID" msprop:FriendlyName="PROD_TOTAL_ID" msprop:DbColumnName="PROD_TOTAL_ID" msprop:design-time-name="fd2aa44b-bd1d-454e-9459-9ea82501286e" type="xs:double" />
+                  <xs:element name="PROD_SRC_ID" msprop:FriendlyName="PROD_SRC_ID" msprop:DbColumnName="PROD_SRC_ID" msprop:design-time-name="70393fca-ad15-4875-80f1-b011a4fad008" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="PROD_EFF_FROM" msprop:FriendlyName="PROD_EFF_FROM" msprop:DbColumnName="PROD_EFF_FROM" msprop:design-time-name="e29ed4f4-457e-4414-a727-2bf595f37235" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="PROD_EFF_TO" msprop:FriendlyName="PROD_EFF_TO" msprop:DbColumnName="PROD_EFF_TO" msprop:design-time-name="84e95a05-4af5-43bf-96c5-75b44215d818" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="PROD_VALID" msprop:FriendlyName="PROD_VALID" msprop:DbColumnName="PROD_VALID" msprop:design-time-name="951f3cc8-60fb-48f0-931a-05325b264a2b" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:choice>
+        </xs:complexType>
+        <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_CUSTOMERS" />
+          <xs:field xpath="CUST_ID" />
+        </xs:unique>
+        <xs:unique name="dbo_PROMOTIONS_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_PROMOTIONS" />
+          <xs:field xpath="PROMO_ID" />
+        </xs:unique>
+        <xs:unique name="dbo_CHANNELS_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_CHANNELS" />
+          <xs:field xpath="CHANNEL_ID" />
+        </xs:unique>
+        <xs:unique name="dbo_TIMES_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_TIMES" />
+          <xs:field xpath="TIME_ID" />
+        </xs:unique>
+        <xs:unique name="dbo_PRODUCTS_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_PRODUCTS" />
+          <xs:field xpath="PROD_ID" />
+        </xs:unique>
+        <xs:keyref name="FK_SALES_TIMES" refer="dbo_TIMES_Constraint1">
+          <xs:selector xpath=".//dbo_SALES" />
+          <xs:field xpath="TIME_ID" />
+        </xs:keyref>
+        <xs:keyref name="FK_SALES_CUSTOMERS" refer="Constraint1">
+          <xs:selector xpath=".//dbo_SALES" />
+          <xs:field xpath="CUST_ID" />
+        </xs:keyref>
+        <xs:keyref name="FK_SALES_CHANNELS" refer="dbo_CHANNELS_Constraint1">
+          <xs:selector xpath=".//dbo_SALES" />
+          <xs:field xpath="CHANNEL_ID" />
+        </xs:keyref>
+        <xs:keyref name="FK_SALES_PRODUCTS" refer="dbo_PRODUCTS_Constraint1">
+          <xs:selector xpath=".//dbo_SALES" />
+          <xs:field xpath="PROD_ID" />
+        </xs:keyref>
+        <xs:keyref name="FK_SALES_PROMOTIONS" refer="dbo_PROMOTIONS_Constraint1">
+          <xs:selector xpath=".//dbo_SALES" />
+          <xs:field xpath="PROMO_ID" />
+        </xs:keyref>
+      </xs:element>
+    </xs:schema>
+    <SH_x0020_Database xmlns="" />
+  </Schema>
+</DataSourceView>
